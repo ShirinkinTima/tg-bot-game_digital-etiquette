@@ -6,7 +6,7 @@ from telebot import types
 from questions import QUEST_DATA, RESULTS_DATA
 
 # Токен вашего бота
-TOKEN = '8031020231:AAERTIeVe1QBcebSRNz8u8nq0t-ihgwzGro'
+TOKEN = ''
 bot = telebot.TeleBot(TOKEN)
 
 # --- РАБОТА С БАЗОЙ ДАННЫХ ---
